@@ -1,0 +1,16 @@
+{
+ "knob": "batch_ramp",
+ "value": "batch_ramp",
+ "label": "batch ramp",
+ "baseline": "False",
+ "baseline_label": "the default setting",
+ "rows": [
+  "runs/index_rows.jsonl",
+  "runs/new.jsonl"
+ ],
+ "fix": {},
+ "family_free": [],
+ "controls": [],
+ "min_values": 4,
+ "values": []
+}

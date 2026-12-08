@@ -1,0 +1,1 @@
+{"tag": "muon_d32_both_16_0.25_lr0.04", "args": {"data": "fineweb_v1024", "layers": 2, "heads": 2, "seq": 64, "batch": 8, "steps": 400, "eval_tokens": 16384, "warmup": 0.05, "decay": 0.5, "d": 32, "lr": 0.04, "sched": "wsd", "min_lr_frac": 0.25, "batch_ramp": 16, "ramp_shape": "inv"}}
